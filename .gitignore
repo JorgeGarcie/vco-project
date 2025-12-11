@@ -1,0 +1,20 @@
+# KiCad backup and autosave files
+*_bak
+*.kicad_prl
+*.*~
+*.tmp
+
+# KiCad generated files
+fp-info-cache
+sym-lib-table-bak
+fp-lib-table-bak
+
+# Backup folders
+*-backups/
+_autosave-*/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
